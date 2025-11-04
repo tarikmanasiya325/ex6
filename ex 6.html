@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Accordion Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    /* Accordion */
+    .accordion {
+      margin-bottom: 10px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .accordion input {
+      display: none;
+    }
+
+    .accordion-header {
+      display: block;
+      padding: 12px;
+      background: #6a81a5;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .accordion-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      padding: 0 15px;
+    }
+
+    .accordion input:checked ~ .accordion-body {
+      max-height: 500px;
+      padding: 15px;
+    }
+
+    /* Card */
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 15px;
+      background: #fff;
+      width: 200px;
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .card .btn {
+      display: inline-block;
+      padding: 8px 12px;
+      margin-top: 10px;
+      background: #0d6efd;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    /* Alerts */
+    .alert {
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .alert.success { background: #d4edda; color: #155724; }
+    .alert.warning { background: #fff3cd; color: #856404; }
+    .alert.danger { background: #f8d7da; color: #721c24; }
+
+    /* Buttons */
+    .btn {
+      padding: 8px 12px;
+      margin: 5px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .btn.primary { background: #0d6efd; color: white; }
+    .btn.secondary { background: #6c757d; color: white; }
+    .btn.success { background: #28a745; color: white; }
+    .btn.danger { background: #dc3545; color: white; }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table th, table td {
+      padding: 10px;
+      border: 1px solid #ddd;
+      text-align: center;
+    }
+    table th {
+      background: #0d6efd;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Bootstrap Components Dashboard</h2>
+
+  <div class="accordion">
+    <input type="checkbox" id="section1">
+    <label class="accordion-header" for="section1">Cards</label>
+    <div class="accordion-body">
+      <div class="card">
+        <img src="https://th.bing.com/th/id/R.92421b790ba354ce99d10b7391b70e77?rik=t8naVNIV27bkxg&riu=http%3a%2f%2fcipher.tagoreeducons.com%2fuploaded_images%2f6798Marwadi+University.jpg&ehk=K6s8FQbV9YMkovEe3%2b9k9Wl1%2f28d0neRBpgOVIlQ%2bGk%3d&risl=&pid=ImgRaw&r=0" alt="Placeholder">
+        <h3>Card Title</h3>
+        <p>Some example text to build on the card title and content.</p>
+        <a href="#" class="btn">Go somewhere</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion">
+    <input type="checkbox" id="section2">
+    <label class="accordion-header" for="section2">Alerts</label>
+    <div class="accordion-body">
+      <div class="alert success">✅ Success alert—check it out!</div>
+      <div class="alert warning">⚠️ Warning alert—check it out!</div>
+      <div class="alert danger">❌ Danger alert—check it out!</div>
+    </div>
+  </div>
+
+  <div class="accordion">
+    <input type="checkbox" id="section3">
+    <label class="accordion-header" for="section3">Buttons</label>
+    <div class="accordion-body">
+      <button class="btn primary">Primary</button>
+      <button class="btn secondary">Secondary</button>
+      <button class="btn success">Success</button>
+      <button class="btn danger">Danger</button>
+    </div>
+  </div>
+
+  <div class="accordion">
+    <input type="checkbox" id="section4">
+    <label class="accordion-header" for="section4">Table</label>
+    <div class="accordion-body">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Role</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Amit</td>
+            <td>Developer</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Priya</td>
+            <td>Designer</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Raj</td>
+            <td>Tester</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
